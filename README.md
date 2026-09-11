@@ -6,4 +6,4 @@
 - **Config:** Dotfiles via Git
 
 ### Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=Lourenzoflorespv-sketch&show_icons=true&theme=radical&hide_border=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=LourenzoARC&show_icons=true&theme=radical&hide_border=true)
