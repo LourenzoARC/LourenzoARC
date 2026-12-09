@@ -61,12 +61,14 @@ O objetivo é manter um fluxo claro: capturar o estado do computador principal, 
 | Configuração e automação | Bash · Python |
 | Ferramentas de desenvolvimento | Git · Neovim |
 
-## GitHub
+## GitHub e projetos
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LourenzoARC&show_icons=true&rank_icon=github&hide_border=true&theme=transparent&include_all_commits=true" alt="Estatísticas públicas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LourenzoARC&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Linguagens públicas mais usadas" />
-</div>
+Em vez de cartões externos que podem falhar ao carregar, deixei os caminhos principais como links diretos do próprio GitHub:
+
+- **[Projeto principal — dotfiles](https://github.com/LourenzoARC/dotfiles):** configurações do Arch Linux, Caelestia, Hyprland, automação e coleção de 111 wallpapers.
+- **[Todos os repositórios públicos](https://github.com/LourenzoARC?tab=repositories):** projetos e código publicado.
+- **[Atividade e contribuições](https://github.com/LourenzoARC?tab=overview):** histórico de commits e contribuições.
+- **[Commits do dotfiles](https://github.com/LourenzoARC/dotfiles/commits/main):** evolução do projeto e alterações recentes.
 
 ---
 
