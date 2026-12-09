@@ -7,6 +7,7 @@
 <p>
   <a href="https://github.com/LourenzoARC/dotfiles">
     <img src="https://img.shields.io/badge/Featured%20project-Dotfiles-334155?style=flat-square&logo=github&logoColor=white" alt="Projeto em destaque" />
+    <img src="https://img.shields.io/github/actions/workflow/status/LourenzoARC/dotfiles/validate-shell.yml?branch=main&style=flat-square&label=checks" alt="Validação de scripts" />
   </a>
   <img src="https://img.shields.io/badge/OS-Arch%20Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" />
   <img src="https://img.shields.io/badge/Desktop-Hyprland-64748B?style=flat-square" alt="Hyprland" />
