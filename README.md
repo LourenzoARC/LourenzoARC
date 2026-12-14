@@ -4,6 +4,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=93C5FD&center=true&vCenter=true&width=760&lines=Arch+Linux+%2F+Hyprland+%2F+Caelestia;Reproducible+desktop+environments;Shell+automation+%2F+QML+%2F+Configuration+as+code" alt="Interesses e tecnologias" />
 
+<img src="https://raw.githubusercontent.com/LourenzoARC/dotfiles/main/assets/animations/slap-slapping.gif" width="224" alt="Animação Slap Slapping" />
+
+
 <p>
   <a href="https://github.com/LourenzoARC/dotfiles">
     <img src="https://img.shields.io/badge/Featured%20project-Dotfiles-334155?style=flat-square&logo=github&logoColor=white" alt="Projeto em destaque" />
