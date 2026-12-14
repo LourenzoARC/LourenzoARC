@@ -1,10 +1,11 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080d18,45:172554,100:312e81&height=220&section=header&text=LOURENZO&fontSize=52&fontColor=F8FAFC&animation=fadeIn&fontAlignY=36&desc=LINUX%20SYSTEMS%20%E2%80%A2%20DESKTOP%20CUSTOMIZATION%20%E2%80%A2%20AUTOMATION&descAlignY=60&descSize=14" alt="Lourenzo — Linux systems and automation" />
+<img width="100%" src="https://media3.giphy.com/media/bqAFYeYPCAboA/giphy.gif" alt="Animação de fogo de Drifters — GIPHY" />
+
+<h1 align="center">LOURENZO</h1>
+<p align="center"><strong>LINUX SYSTEMS • DESKTOP CUSTOMIZATION • AUTOMATION</strong></p>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=93C5FD&center=true&vCenter=true&width=760&lines=Arch+Linux+%2F+Hyprland+%2F+Caelestia;Reproducible+desktop+environments;Shell+automation+%2F+QML+%2F+Configuration+as+code" alt="Interesses e tecnologias" />
-
-<img src="https://raw.githubusercontent.com/LourenzoARC/dotfiles/main/assets/animations/slap-slapping.gif" width="224" alt="Animação Slap Slapping" />
 
 
 <p>
