@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://media3.giphy.com/media/bqAFYeYPCAboA/giphy.gif" alt="Animação de fogo de Drifters — GIPHY" />
+<img width="100%" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3hkdTBzdjI2eW1vMjFvbnV3YWZzNjZhNnpwb2ZyZGw4amZ3MXowbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/0aIY8ZCncOtgh35ftC/giphy.gif" alt="Miles Morales — GIF oficial de Sony Pictures Animation" />
 
 <h1 align="center">LOURENZO</h1>
 <p align="center"><strong>LINUX SYSTEMS • DESKTOP CUSTOMIZATION • AUTOMATION</strong></p>
